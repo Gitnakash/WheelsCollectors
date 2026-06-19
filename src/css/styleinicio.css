@@ -1,0 +1,526 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0);
+    overflow-x: hidden;
+    /* Tira a barra de arrastar pro lado*/
+}
+
+/*-----------------------------------TOPO-------------------------------------*/
+
+header {
+    width: 100%;
+    height: 120px;
+    background-color: #000000;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    border-bottom: 2px solid orange;
+
+}
+
+/* LOGO */
+.logoDiv {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 80%;
+    width: 20%;
+    background-color: rgb(0, 0, 0);
+}
+
+.logoDiv img {
+
+    height: auto;
+    width: 80%;
+}
+
+/* NAV - DO INICIO*/
+
+.botoes {
+
+    width: 80%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+
+}
+
+.botoes a {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+
+    background-color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+
+    border-bottom: 0px solid orange;
+    padding: 5px 5px;
+    font-weight: bold;
+    transition: all 0.15s;
+    width: 10%;
+    height: 30%;
+
+}
+
+.botoes a:hover {
+
+    background-color: rgb(0, 0, 0);
+
+    font-size: 30px;
+    color: orange;
+    border-bottom: 5px solid orange;
+
+}
+
+.botoes a:active {
+
+    color: rgb(0, 195, 255);
+    border-bottom: 5px solid rgb(0, 81, 255);
+
+}
+
+
+/*------------------------------------MAIN-----------------------------------------*/
+
+main {
+    gap: 50px;
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    background-color: #000000;
+    width: 100%;
+}
+
+
+/* BANNER */
+
+.parte1 {
+
+    position: relative;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    scroll-margin-top: 120px;
+}
+
+.parte1 img {
+    z-index: 1;
+    height: auto;
+    width: 100%;
+}
+
+#escritoB {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(179, 255, 0, 0);
+    height: 80%;
+    width: 35%;
+    position: absolute;
+    z-index: 2;
+    top: 7%;
+    left: 5%;
+
+}
+
+#escritoB h1 {
+
+    text-shadow: 0px 0px 20px black;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 4.5cqw;
+    /* Essa unidade de media cqw é a que deixa meio adaptado os texto se mudar o tamanho dos lado do site */
+    font-weight: bold;
+}
+
+#escritoB p {
+
+    text-shadow: 0 0 20px rgb(0, 0, 0);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1.7cqw;
+
+}
+
+.verB {
+
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.9cqw;
+    padding: 5% 5%;
+    background-color: orange;
+    font-family: Arial, sans-serif;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    box-shadow: 0px 0px 0px black;
+    transition: all 0.2s;
+
+}
+
+.verB:hover {
+
+    box-shadow: 0px 0px 20px rgb(255, 255, 255);
+}
+
+/* -------------Parte 2 dos LOTES com as 3 div e o botao pra ver os resto--------- */
+
+.parte2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+    font-family: Arial, sans-serif;
+    color: orange;
+    scroll-margin-top: 120px;
+
+}
+
+#div3lotes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 350px;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+.expoLote {
+    /*texto do ahref*/
+    width: 15%;
+    height: 200px;
+    text-decoration: none;
+}
+
+.loteBox {
+    width: 100%;
+    height: 250px;
+    background-color: rgb(0, 89, 255);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0px 0px 2px white;
+    transition: all 0.2s;
+}
+
+.loteBox img {
+
+    width: 80%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.loteBox:hover {
+    box-shadow: 0px 0px 20px white;
+    background-color: orange;
+    color: black;
+}
+
+.verTodos {
+    width: 15%;
+    height: 100px;
+    background-color: orange;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1.3cqw;
+    text-decoration: none;
+    box-shadow: 0px 0px 0px white;
+    transition: all 0.2s;
+
+}
+
+.verTodos:hover {
+    background-color: rgb(255, 147, 46);
+    box-shadow: 0px 0px 30px rgb(255, 255, 255);
+
+}
+
+/*------------------- Parte 3 dos TIPOS ----------------------*/
+
+.parte3 {
+    gap: 120px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 1700px;
+    font-family: Arial, sans-serif;
+    color: orange;
+    scroll-margin-top: 120px;
+}
+
+#parte3titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#parte3titulo h1 {
+    font-size: 3cqw;
+}
+
+/*Main line*/
+#mainlinetopo {
+    align-items: center;
+    gap: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 400px;
+    color: white;
+
+}
+
+#mainlinetexto h1 {
+    margin: 0;
+
+}
+
+#mainlinetopo img {
+    border-radius: 30px;
+    width: auto;
+    height: 400px;
+}
+
+/*SILVER*/
+
+#silver {
+    align-items: center;
+    gap: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 400px;
+    color: white;
+}
+
+
+
+
+#silver img {
+    border-radius: 30px;
+    width: auto;
+    height: 400px;
+}
+
+/* Premium */
+
+#premium {
+
+    gap: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    width: 100%;
+    height: 400px;
+    color: white;
+}
+
+
+
+#premiumtexto h1 {
+    margin: 0;
+}
+
+#premium img {
+    border-radius: 30px;
+    width: auto;
+    height: 330px;
+}
+
+
+/*Textos dos Tipos */
+
+#mainlinetexto,
+#silvertexto,
+#premiumtexto {
+    padding: 20px 30px;
+    border: 3px solid rgb(255, 166, 0);
+    border-radius: 30px;
+    background-color: rgb(0, 0, 0);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 40%;
+
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 1.5cqw;
+    font-weight: bold;
+
+    box-sizing: border-box;
+}
+
+/*-------------Parte 4 Historia------------------*/
+.parte4 {
+    width: 100%;
+    height: 950px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+
+    font-family: Arial, sans-serif;
+    color: orange;
+    scroll-margin-top: 120px;
+
+    background-color: black;
+    padding-bottom: 80px;
+}
+
+#parte4titulo h1 {
+    font-size: 3cqw;
+}
+
+#historiaconteudo {
+    width: 85%;
+    padding: 50px 60px;
+
+    border: 3px solid rgb(255, 166, 0);
+    border-radius: 30px;
+    background-color: black;
+
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+
+    box-sizing: border-box;
+}
+
+
+.historiabloco {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.historiabloco h1 {
+    margin: 0;
+    font-size: 2.2cqw;
+    color: orange;
+}
+
+.historiabloco p {
+    margin: 0;
+    font-size: 1.6cqw;
+    color: white;
+    line-height: 1.7;
+}
+
+/*----------------------------------------FOOTER------------------------------------ */
+
+/* Div footer maior */
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 170px;
+    background-color: rgb(0, 0, 0);
+    border-top: 2px solid orange;
+    color: white;
+    transition: all 0.2s;
+
+
+}
+
+
+/*Footer - parte esquerda dos contato */
+
+#foot1 {
+    width: 30%;
+    background-color: rgb(0, 0, 0);
+    height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1cqw;
+}
+
+#foot1 a img {
+    width: auto;
+    height: 50px;
+    transition: 0.2s;
+    border-radius: 20px;
+}
+
+#foot1 a img:hover {
+    width: auto;
+    height: 45px;
+}
+
+
+/* Footer -  parte direita */
+
+#foot2 {
+
+    width: 40%;
+    background-color: rgba(0, 0, 0, 0);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1cqw;
+
+}
+
+#foot2 h1 {
+
+    margin: 0;
+    color: orange;
+
+}
